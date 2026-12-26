@@ -14,6 +14,7 @@ I'm a Computer Science undergraduate specializing in AI & ML, with a focus on **
 
 | Project | What it does | Explore |
 | :--- | :--- | :--- |
+| **GridMind RL Lab** | Ten interactive reinforcement learning projects with real browser-based training, seeded evaluation, policy replay, and 44 Jupyter notebooks. | [10 live demos](https://satyammaurya-og.github.io/gridmind-rl-lab/labs/) · [Source & notes](https://github.com/SATYAMMAURYA-OG/gridmind-rl-lab) |
 | **DigOnce INDIA** | Coordinates road excavation and utility work through a shared map, role-based workspaces, and field progress tracking. | [Live demo](https://digonce-india.onrender.com) · [Case study](./projects/digonce-india.md) |
 | **AI-RAG Knowledge Studio** | Answers questions against documents with supporting passages; the public demo uses sample notes. | [Live demo](https://ai-rag-satyammaurya.onrender.com) |
 | **AnimaT Motion Studio** | A developer-oriented animation playground for exploring interactive interface effects and reusable motion patterns. | [Explore](https://animat-motion-studio.vercel.app/generator) |
